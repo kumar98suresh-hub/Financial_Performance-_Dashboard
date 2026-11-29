@@ -1,4 +1,5 @@
-<img width="774" height="451" alt="image" src="https://github.com/user-attachments/assets/8ca10ba6-7c43-47cb-8c4b-a680567ed214" /># Financial Performance Dashboard
+# Financial Performance Dashboard
+
 **Project Overview**
 
 This project showcases the development of an interactive Financial Performance Dashboard using Microsoft Power BI to monitor revenue, cost, profitability, operating expenses, and overall business performance.
